@@ -1,0 +1,35 @@
+{
+  "name": "mcp-preflight",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI to preflight remote MCP servers for OAuth 2.1 discovery (RFC 9728), Streamable HTTP hygiene, and production readiness.",
+  "type": "module",
+  "bin": {
+    "mcp-preflight": "./bin/mcp-preflight.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "oauth",
+    "rfc9728",
+    "preflight",
+    "cli",
+    "streamable-http"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/74wp42m4fc-glitch/mcp-preflight.git"
+  }
+}
